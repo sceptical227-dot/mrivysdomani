@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "mrivys_domain",
+  "version": "${version}",
+  "name": "MrIvy's DOMAIN",
+  "description": "A purple-and-black Minecraft client with a searchable module menu, configurable keybinds and client-side HUD overlays.",
+  "authors": ["MrIvy"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": { "client": ["com.mrivys.domain.DomainClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
